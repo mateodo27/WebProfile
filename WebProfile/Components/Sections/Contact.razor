@@ -1,0 +1,62 @@
+@inject PortfolioService Portfolio
+
+@if (data is not null)
+{
+    <section id="contact" class="section contact-section scroll-animate">
+        <div class="section-container contact-container">
+            <h2 class="section-title"><span class="title-number">@data.SectionNumber.</span> @data.Title</h2>
+            <p class="contact-text">@data.Text</p>
+
+            <div class="contact-form-wrapper">
+                <form id="contact-form" class="contact-form" onsubmit="return handleContactForm(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contact-name">Name</label>
+                            <input type="text" id="contact-name" name="name" placeholder="Your Name" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email</label>
+                            <input type="email" id="contact-email" name="email" placeholder="Your Email" required />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-subject">Subject</label>
+                        <input type="text" id="contact-subject" name="subject" placeholder="Subject" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-message">Message</label>
+                        <textarea id="contact-message" name="message" placeholder="Your message..." rows="5" required></textarea>
+                    </div>
+                    <div class="form-group" style="position:absolute;left:-9999px;" aria-hidden="true" tabindex="-1">
+                        <label for="contact-website">Website</label>
+                        <input type="text" id="contact-website" name="website" autocomplete="off" tabindex="-1" />
+                    </div>
+                    <button type="submit" class="btn-primary-cta btn-submit">
+                        <i class="fa-solid fa-paper-plane"></i> <span>Send Message</span>
+                    </button>
+                </form>
+            </div>
+
+            <div class="contact-links">
+                @foreach (var link in data.Links)
+                {
+                    <a href="@link.Href" class="contact-card"
+                       target="@(link.External ? "_blank" : null)"
+                       rel="@(link.External ? "noopener noreferrer" : null)">
+                        <i class="@link.Icon"></i>
+                        <span>@link.Label</span>
+                    </a>
+                }
+            </div>
+        </div>
+    </section>
+}
+
+@code {
+    private ContactData? data;
+
+    protected override async Task OnInitializedAsync()
+    {
+        data = (await Portfolio.GetDataAsync()).Contact;
+    }
+}

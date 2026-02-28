@@ -1,0 +1,44 @@
+@inject PortfolioService Portfolio
+
+@if (data is not null)
+{
+    <section id="hero" class="hero-section">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-content">
+            <p class="hero-greeting">@data.Greeting</p>
+            <h1 class="hero-name">
+                @data.FirstName <span class="accent">@data.LastName</span>
+                <a href="@data.LinkedInUrl" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="hero-linkedin">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+            </h1>
+            <h2 class="hero-title"><span id="typed-text" data-roles="@string.Join(",", data.Roles)"></span><span class="typing-cursor">|</span></h2>
+            <p class="hero-summary">@data.Summary</p>
+            <div class="hero-cta">
+                <a href="#experience" class="btn-primary-cta">View My Work</a>
+                <a href="#contact" class="btn-outline-cta">Get In Touch</a>
+                <a href="@data.ResumeFile" download class="btn-download">
+                    <i class="fa-solid fa-download"></i> Download CV
+                </a>
+            </div>
+            <div class="hero-stats">
+                @foreach (var stat in data.Stats)
+                {
+                    <div class="stat-item">
+                        <span class="stat-number">@stat.Number</span>
+                        <span class="stat-label">@stat.Label</span>
+                    </div>
+                }
+            </div>
+        </div>
+    </section>
+}
+
+@code {
+    private HeroData? data;
+
+    protected override async Task OnInitializedAsync()
+    {
+        data = (await Portfolio.GetDataAsync()).Hero;
+    }
+}

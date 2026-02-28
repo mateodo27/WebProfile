@@ -4,11 +4,22 @@
     <nav class="navbar">
         <div class="nav-container">
             <a href="#hero" class="nav-logo">&lt;AM/&gt;</a>
-            <div class="nav-links">
+            <div class="nav-links" id="nav-links">
                 <a href="#about">About</a>
                 <a href="#skills">Skills</a>
                 <a href="#experience">Experience</a>
                 <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" onclick="toggleTheme()" title="Toggle theme">
+                    <i id="theme-icon" class="fa-solid fa-sun"></i>
+                </button>
+                <button class="nav-hamburger" id="nav-hamburger" onclick="toggleMobileNav()" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
             </div>
         </div>
     </nav>
@@ -23,6 +34,10 @@
         </div>
     </footer>
 </div>
+
+<button id="back-to-top" class="back-to-top" title="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
 
 <div id="blazor-error-ui">
     An unhandled error has occurred.

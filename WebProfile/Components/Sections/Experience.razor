@@ -1,0 +1,67 @@
+@inject PortfolioService Portfolio
+
+@if (data is not null)
+{
+    <section id="experience" class="section experience-section scroll-animate">
+        <div class="section-container">
+            <h2 class="section-title"><span class="title-number">@data.SectionNumber.</span> @data.Title</h2>
+            <div class="timeline">
+                @foreach (var position in data.Positions)
+                {
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3 class="role">@position.Role</h3>
+                                <span class="date-badge">@position.Date</span>
+                            </div>
+                            @if (position.Entries.Count > 1)
+                            {
+                                @foreach (var entry in position.Entries)
+                                {
+                                    <div class="timeline-sub-entry">
+                                        <h4 class="company">
+                                            <i class="fa-solid fa-building"></i>
+                                            @entry.Company
+                                            <span class="location"><i class="fa-solid fa-location-dot"></i> @entry.Location</span>
+                                        </h4>
+                                        <ul>
+                                            @foreach (var item in entry.Responsibilities)
+                                            {
+                                                <li>@item</li>
+                                            }
+                                        </ul>
+                                    </div>
+                                }
+                            }
+                            else
+                            {
+                                var entry = position.Entries[0];
+                                <h4 class="company">
+                                    <i class="fa-solid fa-building"></i>
+                                    @entry.Company
+                                    <span class="location"><i class="fa-solid fa-location-dot"></i> @entry.Location</span>
+                                </h4>
+                                <ul>
+                                    @foreach (var item in entry.Responsibilities)
+                                    {
+                                        <li>@item</li>
+                                    }
+                                </ul>
+                            }
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </section>
+}
+
+@code {
+    private ExperienceData? data;
+
+    protected override async Task OnInitializedAsync()
+    {
+        data = (await Portfolio.GetDataAsync()).Experience;
+    }
+}

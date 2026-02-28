@@ -1,0 +1,36 @@
+@inject PortfolioService Portfolio
+
+@if (data is not null)
+{
+    <section id="skills" class="section skills-section scroll-animate">
+        <div class="section-container">
+            <h2 class="section-title"><span class="title-number">@data.SectionNumber.</span> @data.Title</h2>
+            <div class="skills-grid">
+                @foreach (var category in data.Categories)
+                {
+                    <div class="skill-category">
+                        <div class="skill-category-header">
+                            <i class="@category.Icon"></i>
+                            <h3>@category.Name</h3>
+                        </div>
+                        <div class="skill-tags">
+                            @foreach (var tag in category.Tags)
+                            {
+                                <span class="skill-tag">@tag</span>
+                            }
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </section>
+}
+
+@code {
+    private SkillsData? data;
+
+    protected override async Task OnInitializedAsync()
+    {
+        data = (await Portfolio.GetDataAsync()).Skills;
+    }
+}

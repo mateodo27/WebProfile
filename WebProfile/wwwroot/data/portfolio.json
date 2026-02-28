@@ -1,0 +1,243 @@
+{
+  "hero": {
+    "greeting": "Hello, I'm",
+    "firstName": "Ariel Matthew",
+    "lastName": "J. Mendoza",
+    "linkedInUrl": "https://www.linkedin.com/in/ariel-matthew-mendoza-585816158/",
+    "roles": [
+      "Senior Software Engineer",
+      "Technical Consultant",
+      "Team Lead",
+      ".NET Specialist"
+    ],
+    "summary": "10+ years crafting scalable software solutions. 5 years consulting for global clients. 2 years leading and mentoring development teams.",
+    "resumeFile": "files/Ariel_Matthew_J_Mendoza_Resume.pdf",
+    "stats": [
+      { "number": "10+", "label": "Years Experience" },
+      { "number": "30+", "label": "Global Clients" },
+      { "number": "5+", "label": "Countries Served" }
+    ]
+  },
+  "about": {
+    "sectionNumber": "01",
+    "title": "About Me",
+    "paragraphs": [
+      "I'm a Senior Software Engineer with over a decade of solid experience across the full Software Development Lifecycle. I specialize in building enterprise-grade applications using the .NET ecosystem, with deep expertise in C#, ASP.NET Core, and Blazor.",
+      "With 5 years of consultancy experience, I've served clients across the <strong>United States</strong>, <strong>United Kingdom</strong>, <strong>Australia</strong>, and the <strong>Philippines</strong> &mdash; delivering solutions ranging from ERP customizations to full-stack web applications.",
+      "I thrive on solving complex technical challenges while maintaining clean, maintainable code. Whether it's migrating legacy systems, integrating third-party services, or architecting new solutions from scratch, I bring both technical depth and business acumen to every project."
+    ],
+    "infoCards": [
+      { "icon": "fa-solid fa-location-dot", "label": "Location", "value": "Taguig City, Philippines" },
+      { "icon": "fa-solid fa-envelope", "label": "Email", "value": "arielmatthewmendoza29@gmail.com" },
+      { "icon": "fa-solid fa-phone", "label": "Phone", "value": "+63 947 897 8596" },
+      { "icon": "fa-solid fa-graduation-cap", "label": "Degree", "value": "BS Computer Science" }
+    ]
+  },
+  "skills": {
+    "sectionNumber": "02",
+    "title": "Skills & Technologies",
+    "categories": [
+      {
+        "icon": "fa-solid fa-code",
+        "name": "Languages & Frameworks",
+        "tags": [ "C#", "ASP.NET MVC", "ASP.NET Core", "Blazor", "T4", "Java" ]
+      },
+      {
+        "icon": "fa-solid fa-palette",
+        "name": "Frontend",
+        "tags": [ "HTML", "CSS", "Bootstrap", "JavaScript", "DevExpress Blazor", "Telerik Blazor", "MudBlazor" ]
+      },
+      {
+        "icon": "fa-solid fa-database",
+        "name": "Databases",
+        "tags": [ "SQL Server", "Oracle", "Oracle Spatial", "Amazon RedShift", "PostgreSQL" ]
+      },
+      {
+        "icon": "fa-solid fa-cloud",
+        "name": "Cloud & DevOps",
+        "tags": [ "Azure", "AWS", "TFS", "Git" ]
+      },
+      {
+        "icon": "fa-solid fa-toolbox",
+        "name": "Tools & Platforms",
+        "tags": [ "REST APIs", "Web Services", "SSRS", "VantagePoint", "Workato", "Autodesk AutoCAD API", "Confluence" ]
+      }
+    ]
+  },
+  "experience": {
+    "sectionNumber": "03",
+    "title": "Professional Experience",
+    "positions": [
+      {
+        "role": "Consultant / Freelance",
+        "date": "Dec 2024 \u2013 Present",
+        "entries": [
+          {
+            "company": "Confidential \u2014 Lead Generation Company",
+            "location": "Philadelphia, US",
+            "responsibilities": [
+              "Developed various internal systems including HR, Web Scraping, Data Harvesting, Data Cleansing, Data Quality Control, and Campaigns Management",
+              "Built integrations with third-party vendors and collaborated with the internal US team",
+              "Generated progress reports and recommended process optimization tools"
+            ]
+          },
+          {
+            "company": "Salmon Software \u2014 Treasury Management",
+            "location": "London, UK",
+            "responsibilities": [
+              "Contributed to migration of legacy software to a modern Blazor application",
+              "Integrated third-party tools including Twilio, SendGrid, and AG Grid",
+              "Handled system security, authentication, SSO, and payment gateway development",
+              "Collaborated with UK and PH teams"
+            ]
+          }
+        ]
+      },
+      {
+        "role": "Principal Consultant",
+        "date": "Aug 2023 \u2013 Oct 2024",
+        "entries": [
+          {
+            "company": "Deltek Systems Inc.",
+            "location": "Makati City, PH",
+            "responsibilities": [
+              "Managed approximately 30 clients across the US and UK",
+              "Handled full project lifecycle: requirement gathering, scoping, documentation, development, testing, delivery, and support",
+              "Served as Technical Consultant for Deltek's VantagePoint ERP",
+              "Performed product customization through scripts, configuration, and reports",
+              "Managed client data integration to Deltek VantagePoint using Workato",
+              "Member of a special team focused on AI initiatives"
+            ]
+          }
+        ]
+      },
+      {
+        "role": "Senior Software Engineer",
+        "date": "Apr 2022 \u2013 Oct 2023",
+        "entries": [
+          {
+            "company": "Remote Staff \u2014 Client: Bestrane Australia",
+            "location": "Melbourne, AU",
+            "responsibilities": [
+              "Primary developer on the Order Management System (OGS), comprising 80% of tenure",
+              "Developed and enhanced features across multiple projects",
+              "Maintained, supported, and resolved production bugs",
+              "Monitored production applications and identified areas for improvement"
+            ]
+          }
+        ]
+      },
+      {
+        "role": "Senior .NET Engineer",
+        "date": "Sep 2019 \u2013 Apr 2022",
+        "entries": [
+          {
+            "company": "KMC Solutions \u2014 Client: Carenet Healthcare",
+            "location": "Texas, US",
+            "responsibilities": [
+              "Managed in-house applications end-to-end: scoping, planning, development, testing, deployment, support, and documentation",
+              "Developed an automation tool for client integration scripts",
+              "Provided on-call support during weekends and holidays",
+              "Monitored application performance and drove feature improvements"
+            ]
+          }
+        ]
+      },
+      {
+        "role": "Senior Software Engineer \u2192 Team Lead",
+        "date": "Jan 2019 \u2013 Sep 2019",
+        "entries": [
+          {
+            "company": "Petsure Services Inc. \u2014 Client: Trupanion",
+            "location": "Washington, US",
+            "responsibilities": [
+              "Worked across multiple modules in a Domain-Driven Design architecture",
+              "Studied and utilized the internal TruFoundation framework",
+              "Promoted from Senior Software Engineer to Team Lead after 6 months",
+              "Led daily standup meetings and mentored team members"
+            ]
+          }
+        ]
+      },
+      {
+        "role": "Senior Consultant",
+        "date": "Feb 2018 \u2013 Feb 2019",
+        "entries": [
+          {
+            "company": "RCG Global Services \u2014 Client: LBC",
+            "location": "Pasay, PH",
+            "responsibilities": [
+              "Contributed to three projects: Remittance Application, Online Booking, and Booking Application",
+              "Developed new features for existing applications and upgraded legacy systems",
+              "Provided production support and handled bulk transaction data issues"
+            ]
+          }
+        ]
+      },
+      {
+        "role": "Software Engineer",
+        "date": "Aug 2017 \u2013 Feb 2018",
+        "entries": [
+          {
+            "company": "Gurango Software Corporation",
+            "location": "Quezon City, PH",
+            "responsibilities": [
+              "Developed and tested the Logan Framework (C#, T4, SideWaffle) for data integration between ASP.NET and CRM applications",
+              "Built and tested modules for the ERC Consumer Website"
+            ]
+          }
+        ]
+      },
+      {
+        "role": "Applications Developer",
+        "date": "Jun 2015 \u2013 May 2017",
+        "entries": [
+          {
+            "company": "Pacific Data Resources",
+            "location": "Makati City, PH",
+            "responsibilities": [
+              "Lead developer on PLDT NetD, a 3-phase, 2-year project encompassing AutoCAD plugins (.NET/Autodesk APIs), a management system (ASP.NET MVC), and a 3D mapping application",
+              "Conducted client meetings and data gathering; managed client concerns and production issues"
+            ]
+          }
+        ]
+      },
+      {
+        "role": "Associate Software Engineer",
+        "date": "Sep 2014 \u2013 Jan 2015",
+        "entries": [
+          {
+            "company": "Accenture Inc.",
+            "location": "Mandaluyong, PH",
+            "responsibilities": [
+              "Completed Java Boot Camp and obtained Java Certification"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "education": {
+    "sectionNumber": "04",
+    "title": "Education",
+    "entries": [
+      {
+        "icon": "fa-solid fa-graduation-cap",
+        "degree": "Bachelor of Science in Computer Science",
+        "school": "University of the East, Manila",
+        "date": "June 2009 \u2013 April 2013"
+      }
+    ]
+  },
+  "contact": {
+    "sectionNumber": "05",
+    "title": "Get In Touch",
+    "text": "I'm always open to discussing new opportunities, interesting projects, or consulting engagements. Feel free to reach out!",
+    "links": [
+      { "icon": "fa-solid fa-envelope", "href": "mailto:arielmatthewmendoza29@gmail.com", "label": "arielmatthewmendoza29@gmail.com" },
+      { "icon": "fa-solid fa-phone", "href": "tel:+639478978596", "label": "+63 947 897 8596" },
+      { "icon": "fa-brands fa-viber", "href": "viber://chat?number=%2B639478978596", "label": "Viber" },
+      { "icon": "fa-brands fa-whatsapp", "href": "https://wa.me/639478978596", "label": "WhatsApp", "external": true }
+    ]
+  }
+}
